@@ -1,0 +1,50 @@
+{
+  "name": "pdfleak",
+  "version": "0.1.0",
+  "description": "Find content that survives redaction in PDFs: text under boxes, old revisions, metadata, annotations, attachments, invisible text, images under boxes.",
+  "type": "module",
+  "bin": {
+    "pdfleak": "dist/bin.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json",
+    "bench": "node test/bench.ts"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "foia",
+    "leak",
+    "security",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "mturacode",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/pdfleak.git"
+  },
+  "homepage": "https://github.com/mturacode/pdfleak#readme",
+  "bugs": {
+    "url": "https://github.com/mturacode/pdfleak/issues"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "packageManager": "pnpm@10.34.9",
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
